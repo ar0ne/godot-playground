@@ -1,4 +1,4 @@
-extends Node2D
+extends Area2D
 
 @export var speed := 400
 @export var offset := 10  # length when to stop the movement to target

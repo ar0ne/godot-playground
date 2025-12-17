@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://ck1hq2d5mlcq0"]
+
+[ext_resource type="Script" uid="uid://do0e30tfv0eu0" path="res://scripts/click_and_move_player.gd" id="1_q1rij"]
+[ext_resource type="Texture2D" uid="uid://bjwsotms4yc6w" path="res://icon.svg" id="2_05vyq"]
+
+[node name="ClickAndMovePlayer" type="Area2D"]
+script = ExtResource("1_q1rij")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_05vyq")

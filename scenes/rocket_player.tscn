@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://fimayvm5jrk0"]
+
+[ext_resource type="Script" uid="uid://cmwvb0oaxgn7a" path="res://scripts/rocket.gd" id="1_ccnvn"]
+[ext_resource type="Texture2D" uid="uid://bjwsotms4yc6w" path="res://icon.svg" id="2_ueil5"]
+
+[node name="rocket" type="Area2D"]
+rotation = -1.5707964
+script = ExtResource("1_ccnvn")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 1.5707964
+texture = ExtResource("2_ueil5")

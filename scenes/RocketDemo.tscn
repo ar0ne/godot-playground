@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3 uid="uid://cuuxg3stfo15x"]
+
+[ext_resource type="PackedScene" uid="uid://fimayvm5jrk0" path="res://scenes/rocket_player.tscn" id="1_d3w4v"]
+
+[node name="RocketDemo" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_right = 283.0
+offset_bottom = 159.0
+text = "Left - rotation left
+Right - rotation right
+Up - move forward"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="rocket" parent="." instance=ExtResource("1_d3w4v")]
+position = Vector2(569, 296)

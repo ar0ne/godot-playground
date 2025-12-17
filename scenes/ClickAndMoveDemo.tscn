@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://dyu30iwversx7"]
+
+[ext_resource type="PackedScene" uid="uid://ck1hq2d5mlcq0" path="res://scenes/click_and_move_player.tscn" id="1_208uj"]
+
+[node name="ClickAndMoveDemo" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_right = 341.0
+offset_bottom = 157.0
+text = "Left Mouse - move to point"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClickAndMovePlayer" parent="." instance=ExtResource("1_208uj")]
+position = Vector2(577, 318)
