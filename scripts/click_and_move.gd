@@ -9,20 +9,6 @@ func _input(event):
 		target_position = event.position
 
 func _process(delta: float) -> void:
-	"""
-	Vector2 position = {x, y}
-	Vector2 target   = {tx, ty}
-	
-	Vector2 direction = (tx − x, ty − y)
-	
-	length = sqrt(dx² + dy²)
-	normalized = (dx / length, dy / length)
-	lenght > 0
-	
-	velocity = (nx × speed, ny × speed)
-	
-	position += velocity × delta
-	"""
 	var velocity = Vector2.ZERO
 	if (target_position - position).length() > offset:
 		velocity = (target_position - position).normalized() * speed
