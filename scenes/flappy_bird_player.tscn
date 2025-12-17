@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://cenipfpcajo08"]
+
+[ext_resource type="Script" uid="uid://66gtlo61ppgw" path="res://scripts/flappy_bird_player.gd" id="1_cyngg"]
+[ext_resource type="Texture2D" uid="uid://bjwsotms4yc6w" path="res://icon.svg" id="2_8t1de"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cyngg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cyngg"]
+size = Vector2(127, 126)
+
+[node name="flappy_bird_player" type="RigidBody2D"]
+physics_material_override = SubResource("PhysicsMaterial_cyngg")
+script = ExtResource("1_cyngg")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_8t1de")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_cyngg")

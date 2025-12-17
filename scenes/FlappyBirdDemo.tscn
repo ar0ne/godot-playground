@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://baa3bk81yqd66"]
+
+[ext_resource type="PackedScene" uid="uid://cenipfpcajo08" path="res://scenes/flappy_bird_player.tscn" id="1_ye5mq"]
+
+[node name="FlappyBirdDemo" type="Node2D"]
+
+[node name="flappy_bird_player" parent="." instance=ExtResource("1_ye5mq")]
+position = Vector2(146, 220)

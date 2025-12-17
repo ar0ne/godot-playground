@@ -12,6 +12,6 @@ func _process(delta: float) -> void:
 	
 	var velocity = Vector2.ZERO
 	if Input.is_action_pressed("up"):
-		velocity = Vector2(speed * cos(rotation), speed * sin(rotation))
+		velocity = Vector2(speed * sin(rotation), -speed * cos(rotation))
 
 	position += velocity * delta
